@@ -2,6 +2,8 @@
 
 A Claude Code / Claude skill that explains a topic to one named audience — and, when the source is a scientific paper, carries the paper's own figures into the explanation and can turn the whole thing into a worksheet with an answer key.
 
+![A white bear in a blue tie studies a research paper figure with a magnifying glass beside a worksheet.](assets/eli5-paper-reading-banner.jpg)
+
 This is a fork of [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5), extended for reading and teaching research papers.
 
 ```
