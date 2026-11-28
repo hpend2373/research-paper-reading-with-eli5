@@ -1,4 +1,4 @@
-# ELI5 with science paper
+# Research paper reading with ELI5
 
 A Claude Code / Claude skill that explains a topic to one named audience — and, when the source is a scientific paper, carries the paper's own figures into the explanation and can turn the whole thing into a worksheet with an answer key.
 
@@ -50,14 +50,14 @@ Claude Code, for one project:
 
 ```bash
 mkdir -p .claude/skills
-git clone https://github.com/hpend2373/eli5-with-science-paper .claude/skills/eli5
+git clone https://github.com/hpend2373/research-paper-reading-with-eli5 .claude/skills/eli5
 ```
 
 Or for every project:
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/hpend2373/eli5-with-science-paper ~/.claude/skills/eli5
+git clone https://github.com/hpend2373/research-paper-reading-with-eli5 ~/.claude/skills/eli5
 ```
 
 Then ask for an explanation and name your audience. With no audience named, it defaults to age five.
