@@ -8,61 +8,15 @@ I built this Claude skill to make research papers easier to understand on a firs
 
 ## Examples
 
-The paper and the numbers below are made up, to show the shape of the output rather than to quote any real study.
+Here the skill is reading an open-access meta-analysis on daylight saving time and heart attacks. The guess comes before the answer, every estimate carries its interval and the number of studies behind it, and the paper's own figure is carried over with its source line and licence.
 
-### Ask at the level you want
+![An explanation page: a clock and heart drawing, a two-button guess with the answer revealed underneath, a table of odds ratios with the number of datasets behind each, and the paper's PRISMA flow diagram labelled with its source and what to notice in it.](assets/demo-explainer-en.png)
 
-> **You:** ELI5 what a p-value is
->
-> **Claude:** Imagine you flip a coin ten times and get nine heads. You'd start to wonder whether the coin is fair. A p-value answers one narrow question: *if the coin really were fair, how often would luck alone give me something this lopsided?* A small one means "that would be a strange thing to see from a fair coin." It does not tell you the coin is rigged, or how rigged.
+Ask for a worksheet instead and you get two files: a learner copy with the answers taken out, and a key that gives the reasoning rather than just the answer, a discussion prompt where the question has no clean answer, and a points table if you asked for scoring.
 
-> **You:** same thing, for a reviewer who works in machine learning
->
-> **Claude:** It is the tail mass of the null sampling distribution beyond your observed statistic — roughly, how surprising your metric would be against a permuted-label baseline. The trap coming from ML: it is conditioned on the null being true, so it is not P(null | data), and it carries no effect size. A p of 0.001 at n=40,000 can sit on a difference nobody would ship.
+![A worksheet beside its answer key. The learner copy has fill-in lines and a starred question; the key explains why the starred question is the one the worksheet turns on.](assets/demo-worksheet-en.png)
 
-### Guess before you see the answer
-
-> **Claude:** The two arms were compared on accuracy and on time-to-converge. Before you read on — which do you think moved more?
->
-> *(you guess)*
->
-> **Claude:** Neither, as it turns out. Both barely moved. What moved was the variance between runs, which is a different claim from the one the abstract leads with.
-
-In an HTML page this becomes a control you set yourself, with the real value revealed only once you act.
-
-### A figure from the paper, labelled
-
-```
-Source figure · Author et al., J Example Physiol 2024, Fig. 2b
-What to notice: the orange points fall below the dashed line only
-after day 3 — later than the abstract implies.
-doi:10.0000/example · CC BY 4.0
-```
-
-An open-access figure ships with its citation and licence line. A paywalled one gets described in words instead.
-
-### A worksheet and its answer key
-
-Learner copy:
-
-```
-2. Which comparison group would you need in order to prove the claim?  ★
-   ____________________________________________________
-
-   Why it works: writing the claim down first gives you an anchor.
-   Every figure afterwards either serves that sentence or does not.
-```
-
-Answer key:
-
-```
-Q2 ★  The untreated but otherwise identical group. Without it,
-      "the treatment did it" and "everyone improves over eight weeks"
-      predict exactly the same data.
-
-      Ask the group whether the two arms were dose-matched. It opens
-      the dose-normalisation problem, which has no clean answer.
-```
+The paper is Manfredini et al., *J Clin Med* 2019 ([CC BY 4.0](https://doi.org/10.3390/jcm8030404)). The figure is theirs; the explanation, the drawing and the worksheet are not.
 
 ## Install
 
