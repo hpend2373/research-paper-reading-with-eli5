@@ -1,6 +1,8 @@
 # Research paper reading with ELI5
 
-A Claude Code / Claude skill that explains a topic to one named audience — and, when the source is a scientific paper, carries the paper's own figures into the explanation and can turn the whole thing into a worksheet with an answer key.
+English · [한국어](README.ko.md)
+
+A Claude skill that explains a topic for the audience you choose. When you bring it a research paper, it uses the authors' figures and asks readers what they expect to see before showing the results. It can also make a worksheet with a separate answer key.
 
 ![A white bear in a blue tie studies a research paper figure with a magnifying glass beside a worksheet.](assets/eli5-paper-reading-banner.jpg)
 
